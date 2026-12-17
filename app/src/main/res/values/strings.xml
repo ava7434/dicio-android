@@ -206,6 +206,11 @@
     <string name="wake_service_start_notification_summary">In Android 11+ Jarvis can\'t start the service without a manual interaction from the user.</string>
     <string name="wake_service_triggered_notification_summary">In Android 10+ Jarvis can\'t start when a wake word is detected without showing a notification.</string>
     <string name="wake_word_setup_title">Setup wake word</string>
+    <string name="background_listening_title">Listening with the screen off</string>
+    <string name="background_listening_battery_description">Battery optimization may stop Jarvis while the screen is off. Remove Jarvis from the optimized apps so it keeps listening.</string>
+    <string name="background_listening_battery_button">Battery</string>
+    <string name="background_listening_full_screen_description">To open itself when you say \"Hey Jarvis\" with the screen off, Jarvis must be allowed to show full-screen notifications. Without it you will only see a notification.</string>
+    <string name="background_listening_full_screen_button">Full screen</string>
     <string name="wake_word_setup_description">Jarvis will wake up automatically whenever you say \"Hey Jarvis\".
         This works by starting a service that always listens in the background.
         All speech processing happens locally, that\'s why you need to download the AI model in advance.</string>

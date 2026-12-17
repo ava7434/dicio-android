@@ -160,6 +160,11 @@
     <string name="wake_service_label">Servizio della parola di attivazione di Jarvis</string>
     <string name="wake_service_triggered_notification_summary">Da Android 10 Jarvis non può aprirsi quando viene identificata una parola di attivazione senza mostrare una notifica.</string>
     <string name="wake_word_setup_title">Configura la parola di attivazione</string>
+    <string name="background_listening_title">Ascolto a schermo spento</string>
+    <string name="background_listening_battery_description">Il risparmio batteria può fermare Jarvis quando lo schermo è spento. Togli Jarvis dalle app ottimizzate, così resta in ascolto.</string>
+    <string name="background_listening_battery_button">Batteria</string>
+    <string name="background_listening_full_screen_description">Per aprirsi quando dici \"Ehi Jarvis\" a schermo spento, Jarvis deve poter mostrare notifiche a schermo intero. Senza questo permesso vedrai solo una notifica.</string>
+    <string name="background_listening_full_screen_button">Schermo intero</string>
     <string name="disable">Disabilita</string>
     <string name="pref_stt_play_sound_title">Riproduci un suono quando inizia l\'ascolto</string>
     <string name="pref_stt_play_sound_summary">Scegli se riprodurre un suono quando Jarvis si mette in ascolto della tua voce e seleziona il canale audio su cui riprodurlo</string>

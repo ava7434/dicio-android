@@ -75,6 +75,10 @@ fun WakeWordWidget(
             onWakeDisable = onWakeDisable,
         )
 
+        WakeState.NotLoaded,
+        WakeState.Loading,
+        WakeState.Loaded -> BackgroundListeningWidget()
+
         else -> {}
     }
 }
