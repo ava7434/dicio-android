@@ -21,7 +21,9 @@ class OpenSkill(correspondingSkillInfo: SkillInfo, data: StandardRecognizerData<
             is Open.Query -> inputData.what?.trim { it <= ' ' }
         }
         val packageManager: PackageManager = ctx.android.packageManager
-        val applicationInfo = userAppName?.let { getMostSimilarApp(packageManager, it) }
+        val applicationInfo = userAppName?.let {
+            getAppFromAlias(packageManager, it) ?: getMostSimilarApp(packageManager, it)
+        }
 
         if (applicationInfo != null) {
             val launchIntent: Intent =
@@ -39,6 +41,26 @@ class OpenSkill(correspondingSkillInfo: SkillInfo, data: StandardRecognizerData<
     }
 
     companion object {
+        /**
+         * Looks [userAppName] up in [AppAliases] and returns the first of the corresponding apps
+         * that is installed and can be launched, if any.
+         */
+        private fun getAppFromAlias(
+            packageManager: PackageManager,
+            userAppName: String,
+        ): ApplicationInfo? {
+            for (packageName in AppAliases.packagesFor(userAppName)) {
+                if (packageManager.getLaunchIntentForPackage(packageName) == null) {
+                    continue // not installed, or it has no launcher activity
+                }
+                try {
+                    return packageManager.getApplicationInfo(packageName, 0)
+                } catch (_: PackageManager.NameNotFoundException) {
+                }
+            }
+            return null
+        }
+
         private fun getMostSimilarApp(
             packageManager: PackageManager,
             appName: String
