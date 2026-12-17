@@ -23,6 +23,9 @@ class AndroidTtsSpeechDevice(private var context: Context, locale: Locale) : Spe
                     val errorCode = setLanguage(locale)
                     if (errorCode >= 0) { // errors are -1 or -2
                         initializedCorrectly = true
+                        // Jarvis voice: a bit lower and a bit slower than the default
+                        setPitch(JARVIS_PITCH)
+                        setSpeechRate(JARVIS_SPEECH_RATE)
                         setOnUtteranceProgressListener(object :
                             UtteranceProgressListener() {
                             override fun onStart(utteranceId: String) {}
@@ -94,5 +97,9 @@ class AndroidTtsSpeechDevice(private var context: Context, locale: Locale) : Spe
 
     companion object {
         val TAG: String = AndroidTtsSpeechDevice::class.simpleName!!
+
+        // 1.0 is the normal value for both
+        const val JARVIS_PITCH = 0.85f
+        const val JARVIS_SPEECH_RATE = 0.95f
     }
 }
