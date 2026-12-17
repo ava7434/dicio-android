@@ -31,7 +31,8 @@ class OpenWakeWordDevice(
     private val owwFolder = File(appContext.filesDir, "openWakeWord")
     private val melFile = FileToDownload(MEL_URL, File(owwFolder, "melspectrogram.tflite"))
     private val embFile = FileToDownload(EMB_URL, File(owwFolder, "embedding.tflite"))
-    private val wakeFile = FileToDownload(WAKE_URL, File(owwFolder, "wake.tflite"))
+    // the file name contains the model name, so that switching model triggers a new download
+    private val wakeFile = FileToDownload(WAKE_URL, File(owwFolder, "hey_jarvis_v0.1.tflite"))
     private val userWakeFile = userWakeFile(appContext)
     private val userWakeFileExists = userWakeFile.exists()
     private val allModelFiles =
@@ -107,7 +108,9 @@ class OpenWakeWordDevice(
             audio[i] = audio16bitPcm[i].toFloat() / 32768.0f
         }
 
-        return model!!.processFrame(audio) > 0.8f
+        // 0.5 is the threshold suggested by openWakeWord for its pretrained "hey jarvis" model,
+        // custom models imported by the user keep the stricter 0.8 used before
+        return model!!.processFrame(audio) > (if (userWakeFileExists) 0.8f else 0.5f)
     }
 
     override fun frameSize(): Int {
@@ -128,7 +131,7 @@ class OpenWakeWordDevice(
         val TAG = OpenWakeWordDevice::class.simpleName
         const val MEL_URL = "https://github.com/dscripka/openWakeWord/releases/download/v0.5.1/melspectrogram.tflite"
         const val EMB_URL = "https://github.com/dscripka/openWakeWord/releases/download/v0.5.1/embedding_model.tflite"
-        const val WAKE_URL = "https://github.com/Stypox/dicio-android/releases/download/v2.0/hey_dicio_v6.0.tflite"
+        const val WAKE_URL = "https://github.com/dscripka/openWakeWord/releases/download/v0.5.1/hey_jarvis_v0.1.tflite"
 
         private fun userWakeFile(context: Context) =
             File(context.filesDir, "openWakeWord/userwake.tflite")

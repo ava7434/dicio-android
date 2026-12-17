@@ -34,7 +34,7 @@
     <string name="pref_stt_auto_finish_summary_on">Skicka vidare taligenkänningsresultat automatiskt till den efterfrågande appen efter att Dicio lyssnat färdigt</string>
     <string name="eval_network_error_description">Dicio kunde inte nå internet. Vänligen kontrollera din anslutning och försök igen.</string>
     <string name="skill_name_current_time">Nuvarande tid</string>
-    <string name="pref_wake_method_summary">Välj vilken tjänst att använda för att lyssna efter \"Hej Dicio\" nyckelordet i bakgrunden</string>
+    <string name="pref_wake_method_summary">Välj vilken tjänst att använda för att lyssna efter \"Hej Jarvis\" nyckelordet i bakgrunden</string>
     <string name="skill_timer_how_much_time">Hur lång ska timern vara?</string>
     <string name="pref_stt_auto_finish_summary_off">Bekräfta manuellt innan taligenkänningsresultat skickas vidare till den efterfrågande appen</string>
     <string name="skill_timer_set_name">OK, timern %1$s kommer att löpa ut om %2$s</string>
@@ -59,13 +59,13 @@
     <string name="skill_timer_query">Tiden löper ut om %1$s</string>
     <string name="skill_timer_query_last">Den sista timern löper ut om %1$s</string>
     <string name="skill_timer_none_canceled">OK, ingen timer avbröts</string>
-    <string name="wake_service_foreground_notification">Lyssnar efter \"Hej Dicio\" nyckelordet</string>
+    <string name="wake_service_foreground_notification">Lyssnar efter \"Hej Jarvis\" nyckelordet</string>
     <string name="wake_service_start_notification">Tryck för att starta Dicios väckningsordtjänst</string>
     <string name="wake_service_triggered_notification">Dicios nyckelord hördes, tryck för att öppna</string>
     <string name="wake_service_start_notification_summary">Under Android 11+ kan Dicio inte starta tjänsten utan manuell interaktion från användaren.</string>
     <string name="wake_word_error_downloading">Ett oväntat fel inträffade under nedladdningen</string>
     <string name="wake_service_triggered_notification_summary">Under Android 10+ kan Dicio inte börja lyssna när nyckelordet upptäcks utan att visa en notis.</string>
-    <string name="wake_word_setup_description">Dicio vaknar automatiskt när du säger \"Hej Dicio\". Detta fungerar genom att starta en tjänst som alltid lyssnar i bakgrunden. All talbehandling sker lokalt, det är därför du behöver ladda ner AI-modellen i förväg.</string>
+    <string name="wake_word_setup_description">Dicio vaknar automatiskt när du säger \"Hej Jarvis\". Detta fungerar genom att starta en tjänst som alltid lyssnar i bakgrunden. All talbehandling sker lokalt, det är därför du behöver ladda ner AI-modellen i förväg.</string>
     <string name="wake_word_error_downloading_network">Dicio kunde inte nå internet. Vänligen kontrollera din anslutning och försök igen.</string>
     <string name="wake_word_error_loading">Ett oväntat fel inträffade medan datan laddades</string>
     <string name="disable">Inaktivera</string>
@@ -197,7 +197,7 @@
     <string name="skill_weather_fahrenheit">°F</string>
     <string name="skill_weather_meters_per_second">m/s</string>
     <string name="skill_weather_miles_per_hour">mph</string>
-    <string name="pref_wake_custom_import_summary_oww">Ersätt standardväckningsordet \"Hey Dicio\" med en anpassad TFLite-modell; du kan ladda ner anpassade modeller från github.com/dscripka/openWakeWord/releases</string>
+    <string name="pref_wake_custom_import_summary_oww">Ersätt standardväckningsordet \"Hey Jarvis\" med en anpassad TFLite-modell; du kan ladda ner anpassade modeller från github.com/dscripka/openWakeWord/releases</string>
     <string name="skill_media_no_media_session">Ingen mediasession är aktiv</string>
     <string name="skill_search_no_results_stop">Sökningen gav inga resultat</string>
     <string name="pref_weather_unit_system_instructions">Använder enheten inställd i \"System setting &gt; System &gt; Languages &amp; input &gt; Regional preferences\"</string>
@@ -210,7 +210,7 @@
     <string name="pref_input_method_external_popup_summary">Öppnar UI:t för en annan app genom ACTION_RECOGNIZE_SPEECH, till exempel whisperIME, Kõnele, Futo Voice Input</string>
     <string name="skill_media_previous">Föregående media…</string>
     <string name="pref_wake_custom_delete">Radera anpassat väckningsord</string>
-    <string name="pref_wake_custom_delete_summary">Återgå till ursprungligt \"Hey Dicio\" väckningsord</string>
+    <string name="pref_wake_custom_delete_summary">Återgå till ursprungligt \"Hey Jarvis\" väckningsord</string>
     <string name="pref_wake_custom_import">Importera anpassat väckningsord</string>
     <string name="eval_no_match_repeat">Kan du upprepa?</string>
     <string name="skill_media_next">Nästa media…</string>
