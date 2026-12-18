@@ -1,27 +1,18 @@
 package org.stypox.dicio.ui.home
 
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.QuestionAnswer
-import androidx.compose.material3.FabPosition
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.tooling.preview.PreviewParameter
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -31,13 +22,11 @@ import kotlinx.coroutines.launch
 import org.dicio.skill.context.SkillContext
 import org.dicio.skill.skill.Permission
 import org.dicio.skill.skill.SkillInfo
-import org.stypox.dicio.R
 import org.stypox.dicio.di.SkillContextImpl
 import org.stypox.dicio.eval.SkillEvaluator
 import org.stypox.dicio.io.input.InputEvent
 import org.stypox.dicio.io.input.SttState
 import org.stypox.dicio.io.wake.WakeState
-import org.stypox.dicio.ui.nav.SearchTopAppBar
 import org.stypox.dicio.ui.theme.AppTheme
 import org.stypox.dicio.ui.util.InteractionLogPreviews
 import org.stypox.dicio.ui.util.SkillInfoPreviews
@@ -131,49 +120,18 @@ fun HomeScreen(
     navigationIcon: @Composable () -> Unit,
     snackbarHost: @Composable () -> Unit,
 ) {
-    var searchString by rememberSaveable { mutableStateOf<String?>(null) }
-
-    Scaffold(
-        topBar = {
-            SearchTopAppBar(
-                searchString = searchString,
-                setSearchString = { searchString = it },
-                onSearch = onManualUserInput,
-                hint = stringResource(R.string.text_input_hint),
-                title = {
-                    Text(text = stringResource(R.string.app_name))
-                },
-                searchIcon = {
-                    Icon(
-                        imageVector = Icons.Default.QuestionAnswer,
-                        contentDescription = stringResource(R.string.text_input_hint),
-                    )
-                },
-                navigationIcon = navigationIcon,
-            )
-        },
-        content = { paddingValues ->
-            InteractionList(
-                skillContext = skillContext,
-                skills = skills,
-                interactionLog = interactionLog,
-                onConfirmedQuestionClick = { searchString = it },
-                wakeState = wakeState,
-                onWakeDownload = onWakeDownload,
-                onWakeDisable = onWakeDisable,
-                modifier = Modifier.padding(paddingValues),
-            )
-        },
-        floatingActionButton = {
-            // if the STT state is null, it means the user disabled the STT
-            if (sttState != null) {
-                SttFab(
-                    state = sttState,
-                    onClick = onSttClick,
-                )
-            }
-        },
-        floatingActionButtonPosition = FabPosition.Center,
+    // the Jarvis HUD replaces the old list of cards; it shows the same data (see HudScreen.kt)
+    HudScreen(
+        skillContext = skillContext,
+        skills = skills,
+        interactionLog = interactionLog,
+        sttState = sttState,
+        onSttClick = onSttClick,
+        wakeState = wakeState,
+        onWakeDownload = onWakeDownload,
+        onWakeDisable = onWakeDisable,
+        onManualUserInput = onManualUserInput,
+        navigationIcon = navigationIcon,
         snackbarHost = snackbarHost,
     )
 }

@@ -286,4 +286,49 @@
     <string name="about_privacy_title">Privacy policy</string>
     <string name="about_privacy_description">Dicio connects to external services only when a skill is expected to do so, or to download machine learning models during setup. All speech processing is performed locally on-device, and most skills can be used offline.</string>
     <string name="about_privacy_link" translatable="false">https://stypox.org/dicio-privacy-policy.html</string>
+    <string name="hud_greeting">Ready. Tap the reactor to talk to me, or type a command.</string>
+    <string name="hud_you">YOU</string>
+    <string name="hud_help">Help</string>
+    <string name="hud_input_hint">&gt; command…</string>
+    <string name="hud_send">Send</string>
+    <string name="hud_status_ready">ready</string>
+    <string name="hud_status_listening">listening</string>
+    <string name="hud_status_thinking">processing</string>
+    <string name="hud_status_speaking">speaking</string>
+    <string name="hud_status_wake">hey jarvis</string>
+    <string name="hud_day">DAY</string>
+    <string name="hud_week">WEEK</string>
+    <string name="hud_state">STATE</string>
+    <string name="hud_charging">CHARGING</string>
+    <string name="hud_full">FULL</string>
+    <string name="hud_in_use">IN USE</string>
+    <string name="hud_temp">TEMP</string>
+    <string name="hud_recharge">FULL IN</string>
+    <string name="hud_cellular">MOBILE</string>
+    <string name="hud_net_validated">OK</string>
+    <string name="hud_net_limited">LIMITED</string>
+    <string name="hud_metered">METERED</string>
+    <string name="hud_yes">YES</string>
+    <string name="hud_no">NO</string>
+    <string name="hud_free">FREE</string>
+    <string name="hud_system">SYSTEM</string>
+    <string name="hud_screen">SCREEN</string>
+    <string name="hud_session">SESSION</string>
+    <string name="hud_wake_word">HEY JARVIS</string>
+    <string name="hud_on">ON</string>
+    <string name="hud_off">OFF</string>
+    <string-array name="hud_chip_labels">
+        <item>Time</item>
+        <item>Weather</item>
+        <item>Timer 5\'</item>
+        <item>WhatsApp</item>
+        <item>Joke</item>
+    </string-array>
+    <string-array name="hud_chip_queries">
+        <item>what time is it</item>
+        <item>what is the weather</item>
+        <item>set a timer for 5 minutes</item>
+        <item>open WhatsApp</item>
+        <item>tell me a joke</item>
+    </string-array>
 </resources>

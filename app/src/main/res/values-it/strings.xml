@@ -247,4 +247,49 @@
     <string name="failed_to_copy">Impossibile copiare negli appunti</string>
     <string name="skill_translation_auto">Auto</string>
     <string name="skill_search_duckduckgo_recaptcha">DuckDuckGo non ha fornito risultati: richiede la risoluzione di un Captcha</string>
+    <string name="hud_greeting">Pronto. Tocca il reattore per parlarmi, oppure scrivi un comando.</string>
+    <string name="hud_you">TU</string>
+    <string name="hud_help">Aiuto</string>
+    <string name="hud_input_hint">&gt; comando…</string>
+    <string name="hud_send">Invia</string>
+    <string name="hud_status_ready">pronto</string>
+    <string name="hud_status_listening">in ascolto</string>
+    <string name="hud_status_thinking">elaboro</string>
+    <string name="hud_status_speaking">parlo</string>
+    <string name="hud_status_wake">ehi jarvis</string>
+    <string name="hud_day">GIORNO</string>
+    <string name="hud_week">SETT.</string>
+    <string name="hud_state">STATO</string>
+    <string name="hud_charging">IN CARICA</string>
+    <string name="hud_full">CARICA</string>
+    <string name="hud_in_use">IN USO</string>
+    <string name="hud_temp">TEMP.</string>
+    <string name="hud_recharge">PIENA TRA</string>
+    <string name="hud_cellular">MOBILE</string>
+    <string name="hud_net_validated">OK</string>
+    <string name="hud_net_limited">LIMITATA</string>
+    <string name="hud_metered">A CONSUMO</string>
+    <string name="hud_yes">SÌ</string>
+    <string name="hud_no">NO</string>
+    <string name="hud_free">LIBERA</string>
+    <string name="hud_system">SISTEMA</string>
+    <string name="hud_screen">SCHERMO</string>
+    <string name="hud_session">SESSIONE</string>
+    <string name="hud_wake_word">EHI JARVIS</string>
+    <string name="hud_on">ATTIVO</string>
+    <string name="hud_off">SPENTO</string>
+    <string-array name="hud_chip_labels">
+        <item>Ora</item>
+        <item>Meteo</item>
+        <item>Timer 5\'</item>
+        <item>WhatsApp</item>
+        <item>Battuta</item>
+    </string-array>
+    <string-array name="hud_chip_queries">
+        <item>che ore sono</item>
+        <item>che tempo fa</item>
+        <item>timer 5 minuti</item>
+        <item>apri WhatsApp</item>
+        <item>dimmi una barzelletta</item>
+    </string-array>
 </resources>
