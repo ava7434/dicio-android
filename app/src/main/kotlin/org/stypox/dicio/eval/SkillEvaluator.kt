@@ -68,14 +68,16 @@ class SkillEvaluatorImpl(
                 addErrorInteractionFromPending(event.throwable)
             }
             is InputEvent.Final -> {
+                // "ehi Jarvis, apri WhatsApp" -> "apri WhatsApp"
+                val utterances = event.utterances.map { WakePrefix.strip(it.first) }
                 _state.value = _state.value.copy(
                     pendingQuestion = PendingQuestion(
-                        userInput = event.utterances[0].first,
+                        userInput = utterances[0],
                         continuesLastInteraction = skillRanker.hasAnyBatches(),
                         skillBeingEvaluated = null,
                     )
                 )
-                evaluateMatchingSkill(event.utterances.map { it.first })
+                evaluateMatchingSkill(utterances)
             }
             InputEvent.None -> {
                 _state.value = _state.value.copy(pendingQuestion = null)
