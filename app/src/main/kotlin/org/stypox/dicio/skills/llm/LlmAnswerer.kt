@@ -15,7 +15,9 @@ object LlmAnswerer {
     private const val TAG = "LlmAnswerer"
 
     suspend fun answer(ctx: SkillContext, question: String): LlmOutput? {
-        if (question.isBlank() || !LlmModelManager.isInstalled(ctx.android)) {
+        if (!LlmInfo.isSupported || question.isBlank() ||
+            !LlmModelManager.isInstalled(ctx.android)
+        ) {
             return null
         }
 

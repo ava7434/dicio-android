@@ -34,6 +34,10 @@
     <uses-feature android:name="android.hardware.telephony" android:required="false" />
 
     <!-- allowBackup=false because of a critical nasty bug: https://medium.com/p/924c91bafcac -->
+    <!-- MediaPipe LLM Inference declares minSdk 24: the language model skill is enabled only
+         from Android 7.0, see LlmInfo.build -->
+    <uses-sdk tools:overrideLibrary="com.google.mediapipe.tasks.genai" />
+
     <application
         android:name=".App"
         android:allowBackup="false"

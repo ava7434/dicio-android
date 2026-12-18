@@ -1,6 +1,7 @@
 package org.stypox.dicio.skills.llm
 
 import android.content.Context
+import android.os.Build
 import android.text.format.Formatter
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -50,7 +51,12 @@ object LlmInfo : SkillInfo("llm") {
     override fun icon() =
         rememberVectorPainter(Icons.Default.Psychology)
 
-    override fun build(ctx: SkillContext): Skill<*> = NeverMatchingSkill
+    /** MediaPipe LLM Inference needs Android 7.0 (API 24) or later. */
+    val isSupported: Boolean
+        get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.N
+
+    override fun build(ctx: SkillContext): Skill<*>? =
+        if (isSupported) NeverMatchingSkill else null
 
     private object NeverMatchingSkill : Skill<Unit>(LlmInfo, Specificity.LOW) {
         override fun score(ctx: SkillContext, input: String): Pair<Score, Unit> =
