@@ -292,4 +292,25 @@
         <item>apri WhatsApp</item>
         <item>dimmi una barzelletta</item>
     </string-array>
+    <string name="skill_name_jarvis">Jarvis</string>
+    <string name="skill_sentence_example_jarvis">Sei operativo?</string>
+    <string name="skill_jarvis_battery">Batteria al %1$d per cento.</string>
+    <string name="skill_jarvis_identity">Sono Jarvis, il tuo assistente. Lavoro tutto sul telefono, senza servizi esterni: apro le app, ti dico ora e meteo, imposto timer, faccio calcoli e altro ancora. Tocca Aiuto per l\'elenco completo.</string>
+    <string name="skill_jarvis_greeting">%1$s. Dimmi pure.</string>
+    <string name="skill_jarvis_morning">Buongiorno</string>
+    <string name="skill_jarvis_afternoon">Buon pomeriggio</string>
+    <string name="skill_jarvis_evening">Buonasera</string>
+    <string name="skill_jarvis_night">Sono sveglio</string>
+    <string-array name="skill_jarvis_status">
+        <item>Tutti i sistemi sono operativi.</item>
+        <item>Operativo e in ascolto.</item>
+        <item>Sempre qui, pronto a darti una mano.</item>
+        <item>Sistemi in ordine, nessuna anomalia.</item>
+    </string-array>
+    <string-array name="skill_jarvis_thanks">
+        <item>Figurati.</item>
+        <item>Dovere.</item>
+        <item>Quando vuoi.</item>
+        <item>È un piacere.</item>
+    </string-array>
 </resources>

@@ -50,6 +50,14 @@ skills:
     sentences:
       - id: command
 
+  - id: jarvis
+    specificity: medium
+    sentences:
+      - id: status
+      - id: identity
+      - id: thanks
+      - id: greeting
+
   - id: open
     specificity: medium
     sentences:

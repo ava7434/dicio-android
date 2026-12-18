@@ -1,0 +1,17 @@
+status:
+  - are you online|operational|awake|ready|there|up|listening
+  - how are you
+  - system|systems status
+  - status report
+
+identity:
+  - who are you
+  - what is your name
+  - what can you do
+
+thanks:
+  - thanks|(thank you) a lot?
+
+greeting:
+  - hi|hello|hey|ok jarvis?
+  - jarvis

@@ -331,4 +331,24 @@
         <item>open WhatsApp</item>
         <item>tell me a joke</item>
     </string-array>
+    <string name="skill_name_jarvis">Jarvis</string>
+    <string name="skill_sentence_example_jarvis">Are you online?</string>
+    <string name="skill_jarvis_battery">Battery at %1$d percent.</string>
+    <string name="skill_jarvis_identity">I am Jarvis, your assistant. I work entirely on the phone, with no external services: I open apps, tell you the time and the weather, set timers, do calculations and more. Tap Help for the full list.</string>
+    <string name="skill_jarvis_greeting">%1$s. Go ahead.</string>
+    <string name="skill_jarvis_morning">Good morning</string>
+    <string name="skill_jarvis_afternoon">Good afternoon</string>
+    <string name="skill_jarvis_evening">Good evening</string>
+    <string name="skill_jarvis_night">I am awake</string>
+    <string-array name="skill_jarvis_status">
+        <item>All systems are operational.</item>
+        <item>Online and listening.</item>
+        <item>Always here, ready to help.</item>
+        <item>Systems nominal, no anomalies.</item>
+    </string-array>
+    <string-array name="skill_jarvis_thanks">
+        <item>You are welcome.</item>
+        <item>My pleasure.</item>
+        <item>Anytime.</item>
+    </string-array>
 </resources>

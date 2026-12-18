@@ -1,0 +1,22 @@
+status:
+  - sei operativo|attivo|online|sveglio|pronto|connesso|(in linea)|(in ascolto)
+  - ci sei
+  - come stai|va
+  - tutto bene|ok|(a posto)
+  - stato del? sistema|sistemi
+  - rapporto di? stato
+
+identity:
+  - chi sei
+  - come ti chiami
+  - cosa sei
+  - che? cosa sai fare
+
+thanks:
+  - grazie mille?
+  - ti ringrazio
+  - molte|tante grazie
+
+greeting:
+  - ciao|salve|buongiorno|buonasera|buonanotte|ehi|ei|hey|e|ok jarvis?
+  - jarvis
