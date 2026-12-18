@@ -25,6 +25,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.MicNone
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -94,7 +95,9 @@ fun HudConsole(
                 item {
                     ConsoleLine(jarvis = true) {
                         Box(modifier = Modifier.fillMaxWidth()) {
-                            qa.answer.GraphicalOutput(ctx = skillContext)
+                            CompactTypography {
+                                qa.answer.GraphicalOutput(ctx = skillContext)
+                            }
                         }
                     }
                 }
@@ -122,6 +125,28 @@ fun HudConsole(
             listState.animateScrollToItem(last)
         }
     }
+}
+
+/**
+ * Skill outputs use big headlines, made for full-width cards; in the console they are scaled down
+ * so that a couple of answers fit at once.
+ */
+@Composable
+private fun CompactTypography(content: @Composable () -> Unit) {
+    val t = MaterialTheme.typography
+    MaterialTheme(
+        colorScheme = MaterialTheme.colorScheme,
+        typography = t.copy(
+            displayLarge = t.headlineMedium,
+            displayMedium = t.headlineSmall,
+            displaySmall = t.titleLarge,
+            headlineLarge = t.titleLarge,
+            headlineMedium = t.titleMedium.copy(fontSize = 18.sp, lineHeight = 23.sp),
+            headlineSmall = t.titleMedium.copy(fontSize = 17.sp, lineHeight = 22.sp),
+            bodyLarge = t.bodyMedium.copy(fontSize = 15.sp),
+        ),
+        content = content,
+    )
 }
 
 @Composable
