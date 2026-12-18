@@ -1,0 +1,15 @@
+add:
+  - add|put .items. to|on the? shopping|grocery? list
+  - i need to buy .items.
+
+remove:
+  - remove|delete|take .items. from|off the? shopping|grocery? list
+  - i bought .items.
+
+read:
+  - what is on|in the? shopping|grocery? list
+  - read|show me? the? shopping|grocery? list
+  - what do i need to buy
+
+clear:
+  - clear|empty the? shopping|grocery? list

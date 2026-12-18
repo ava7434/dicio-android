@@ -313,4 +313,15 @@
         <item>Quando vuoi.</item>
         <item>È un piacere.</item>
     </string-array>
+    <string name="skill_name_shopping_list">Lista della spesa</string>
+    <string name="skill_sentence_example_shopping_list">Aggiungi il latte alla lista della spesa</string>
+    <string name="skill_shopping_list_and">e</string>
+    <string name="skill_shopping_list_added">Ho aggiunto %1$s alla lista.</string>
+    <string name="skill_shopping_list_already">%1$s è già nella lista.</string>
+    <string name="skill_shopping_list_what_to_add">Cosa aggiungo alla lista?</string>
+    <string name="skill_shopping_list_removed">Ho tolto %1$s dalla lista.</string>
+    <string name="skill_shopping_list_not_found">Nella lista non trovo %1$s.</string>
+    <string name="skill_shopping_list_content">Nella lista ci sono: %1$s.</string>
+    <string name="skill_shopping_list_empty">La lista della spesa è vuota.</string>
+    <string name="skill_shopping_list_cleared">Ho svuotato la lista della spesa.</string>
 </resources>

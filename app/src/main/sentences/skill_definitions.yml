@@ -58,6 +58,20 @@ skills:
       - id: thanks
       - id: greeting
 
+  - id: shopping_list
+    specificity: high
+    sentences:
+      - id: add
+        captures:
+          - id: items
+            type: string
+      - id: remove
+        captures:
+          - id: items
+            type: string
+      - id: read
+      - id: clear
+
   - id: open
     specificity: medium
     sentences:

@@ -351,4 +351,15 @@
         <item>My pleasure.</item>
         <item>Anytime.</item>
     </string-array>
+    <string name="skill_name_shopping_list">Shopping list</string>
+    <string name="skill_sentence_example_shopping_list">Add milk to the shopping list</string>
+    <string name="skill_shopping_list_and">and</string>
+    <string name="skill_shopping_list_added">I added %1$s to the list.</string>
+    <string name="skill_shopping_list_already">%1$s is already on the list.</string>
+    <string name="skill_shopping_list_what_to_add">What should I add to the list?</string>
+    <string name="skill_shopping_list_removed">I removed %1$s from the list.</string>
+    <string name="skill_shopping_list_not_found">I can\'t find %1$s on the list.</string>
+    <string name="skill_shopping_list_content">On the list: %1$s.</string>
+    <string name="skill_shopping_list_empty">The shopping list is empty.</string>
+    <string name="skill_shopping_list_cleared">I cleared the shopping list.</string>
 </resources>

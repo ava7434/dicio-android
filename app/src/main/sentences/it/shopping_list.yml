@@ -1,0 +1,16 @@
+add:
+  - aggiungi|metti|inserisci|segna|scrivi .items. a|alla|in|nella|sulla lista (della spesa)?
+  - aggiungi|metti|inserisci|segna|scrivi a|alla|in|nella|sulla lista (della spesa)? .items.
+  - devo|dobbiamo comprare|prendere .items.
+
+remove:
+  - togli|rimuovi|cancella|elimina|leva .items. da|dalla lista (della spesa)?
+  - ho|abbiamo comprato .items.
+
+read:
+  - cosa|che c<i?> è|e (da comprare)|(nella|sulla lista (della spesa)?)
+  - leggi<mi?>|dimmi|mostra<mi?> la lista (della spesa)?
+  - cosa|che devo comprare|prendere
+
+clear:
+  - svuota|cancella|azzera|pulisci la|tutta la? lista (della spesa)?
