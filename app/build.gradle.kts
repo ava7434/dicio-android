@@ -180,6 +180,9 @@ dependencies {
     // LiteRT / Tensorflow Lite
     implementation(libs.litert)
 
+    // MediaPipe LLM Inference (small language model that runs on the phone)
+    implementation(libs.mediapipe.genai)
+
     // OkHttp
     implementation(platform(libs.okhttp.bom))
     implementation(libs.okhttp)

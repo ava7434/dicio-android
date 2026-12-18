@@ -324,4 +324,17 @@
     <string name="skill_shopping_list_content">Nella lista ci sono: %1$s.</string>
     <string name="skill_shopping_list_empty">La lista della spesa è vuota.</string>
     <string name="skill_shopping_list_cleared">Ho svuotato la lista della spesa.</string>
+    <string name="skill_name_llm">Modello linguistico (offline)</string>
+    <string name="skill_sentence_example_llm">Spiegami i buchi neri in parole semplici</string>
+    <string name="skill_llm_description">Un piccolo modello linguistico che gira sul telefono, senza internet e gratis. Risponde alle domande che gli altri skill non capiscono. La prima risposta ci mette qualche secondo, perché il modello deve caricarsi.</string>
+    <string name="skill_llm_download">Scarica Qwen 2.5 1.5B (%1$s)</string>
+    <string name="skill_llm_download_note">Usa il Wi-Fi: il file è grande. Si scarica una volta sola da Hugging Face, poi resta tutto sul telefono.</string>
+    <string name="skill_llm_import">Importa un file .task</string>
+    <string name="skill_llm_downloading">Download del modello… %1$s</string>
+    <string name="skill_llm_importing">Copia del modello in corso…</string>
+    <string name="skill_llm_cancel">Annulla</string>
+    <string name="skill_llm_installed">Modello installato: %1$s (%2$s)</string>
+    <string name="skill_llm_delete">Elimina il modello</string>
+    <string name="skill_llm_failed">Qualcosa è andato storto: %1$s</string>
+    <string name="skill_llm_system_prompt">Sei Jarvis, l\'assistente vocale personale dell\'utente: cortese, preciso, con un tocco di ironia inglese. Oggi è %1$s, sono le %2$s. Rispondi sempre in italiano, in due o tre frasi brevi al massimo, adatte a essere lette ad alta voce: niente elenchi, niente markdown, niente emoji. Se non sai una cosa, dillo invece di inventarla.</string>
 </resources>

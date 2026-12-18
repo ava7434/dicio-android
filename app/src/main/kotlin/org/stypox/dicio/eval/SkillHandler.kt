@@ -34,6 +34,7 @@ import org.stypox.dicio.skills.joke.JokeInfo
 import org.stypox.dicio.skills.flashlight.FlashlightInfo
 import org.stypox.dicio.skills.jarvis.JarvisInfo
 import org.stypox.dicio.skills.shopping_list.ShoppingListInfo
+import org.stypox.dicio.skills.llm.LlmInfo
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -62,6 +63,7 @@ class SkillHandler @Inject constructor(
         FlashlightInfo,
         JarvisInfo,
         ShoppingListInfo,
+        LlmInfo,
     )
 
     private val fallbackSkillInfoList = listOf(
@@ -95,7 +97,10 @@ class SkillHandler @Inject constructor(
                     _enabledSkillsInfo.value = newEnabledSkillsInfo.map { (info, _skill) -> info }
                     _skillRanker.value = SkillRanker(
                         newEnabledSkillsInfo.map { (_info, skill) -> skill },
-                        fallbackSkillInfoList[0].build(skillContext)!!,
+                        TextFallbackInfo.build(
+                            skillContext,
+                            useLlm = enabledSkills.getOrDefault(LlmInfo.id, true),
+                        ),
                     )
                 }
         }

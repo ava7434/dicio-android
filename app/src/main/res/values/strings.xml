@@ -362,4 +362,17 @@
     <string name="skill_shopping_list_content">On the list: %1$s.</string>
     <string name="skill_shopping_list_empty">The shopping list is empty.</string>
     <string name="skill_shopping_list_cleared">I cleared the shopping list.</string>
+    <string name="skill_name_llm">Language model (offline)</string>
+    <string name="skill_sentence_example_llm">Explain black holes in simple words</string>
+    <string name="skill_llm_description">A small language model that runs on the phone, without internet and for free. It answers the questions that the other skills do not understand. The first answer takes a few seconds, because the model has to load.</string>
+    <string name="skill_llm_download">Download Qwen 2.5 1.5B (%1$s)</string>
+    <string name="skill_llm_download_note">Use Wi-Fi: it is a big file. It is downloaded once from Hugging Face, then everything stays on the phone.</string>
+    <string name="skill_llm_import">Import a .task file</string>
+    <string name="skill_llm_downloading">Downloading the model… %1$s</string>
+    <string name="skill_llm_importing">Copying the model…</string>
+    <string name="skill_llm_cancel">Cancel</string>
+    <string name="skill_llm_installed">Installed model: %1$s (%2$s)</string>
+    <string name="skill_llm_delete">Delete the model</string>
+    <string name="skill_llm_failed">Something went wrong: %1$s</string>
+    <string name="skill_llm_system_prompt">You are Jarvis, the personal voice assistant of the user, polite and with a touch of British irony. Today is %1$s, it is %2$s. Always answer in English, in at most two or three short sentences that can be read aloud: no lists, no markdown, no emoji. If you do not know something, say so instead of making it up.</string>
 </resources>

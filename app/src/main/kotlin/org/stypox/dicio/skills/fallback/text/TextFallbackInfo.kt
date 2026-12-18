@@ -24,4 +24,9 @@ object TextFallbackInfo : SkillInfo("text") {
     override fun build(ctx: SkillContext): Skill<*> {
         return TextFallbackSkill(TextFallbackInfo)
     }
+
+    /** @param useLlm whether the local language model may answer in place of "non ho capito" */
+    fun build(ctx: SkillContext, useLlm: Boolean): Skill<*> {
+        return TextFallbackSkill(TextFallbackInfo, useLlm)
+    }
 }
