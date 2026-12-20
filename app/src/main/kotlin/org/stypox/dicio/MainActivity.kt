@@ -162,9 +162,11 @@ class MainActivity : BaseActivity() {
     }
 
     override fun onDestroy() {
-        // the wake word service remains active in the background,
-        // so we need to release resources that it does not need manually
-        sttInputDevice.reinitializeToReleaseResources()
+        // while the wake word service runs, it keeps the speech model loaded so that the next
+        // time Jarvis is ready right away; otherwise release it, nobody needs it anymore
+        if (!WakeService.isServiceActive) {
+            sttInputDevice.reinitializeToReleaseResources()
+        }
         isCreated -= 1
         super.onDestroy()
     }
